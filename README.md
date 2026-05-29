@@ -9,10 +9,16 @@ Firebase Features:
 Login/logout.
 
 
+Testing screenshots:
+- Jest
+![alt text](image-2.png)
 
+- React DevTools
+![screenshot1](image.png)
+![acreenshot2](image-1.png)
 
-
-
+- Firebase Test Lab
+![alt text](image-3.png)
 
 
 
